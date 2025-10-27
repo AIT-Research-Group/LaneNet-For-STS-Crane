@@ -3,7 +3,7 @@
 
 Reference PyTorch implementation for **RTG lane detection** inspired by:
 
-> *PortLaneNet: Enhancing Port RTG Lane Detection with Explicit Feature Learning Network*
+> *PortLaneNet: Enhancing Port RTG Lane Detection*
 
 This repository splits the original single-file script into a clean Python package.
 
